@@ -1,0 +1,13 @@
+Package: aiintegrationrpublicpolicy
+Title: Observatório do Dinheiro Público: Public Spending and Tax Burden Explorer in R
+Version: 0.1.0
+Description: A Shiny application that computes the taxes paid by a Brazilian
+    wage earner under the 2026 rules (INSS, IRRF with Lei 15.270/2025, ICMS,
+    PIS/Cofins) and shows where public spending goes, compared with the OECD
+    average. Includes the R scripts that reproduce the OECD comparison from
+    open data.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports: shiny
+Suggests: utils, stats

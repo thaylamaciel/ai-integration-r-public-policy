@@ -1,0 +1,50 @@
+function_name,function_total_brl_million,subfunction,subfunction_brl_million
+Proteção social,1941604,Aposentadorias,1041075
+Proteção social,1941604,Pensões,327191
+Proteção social,1941604,Doença e invalidez,202132
+Proteção social,1941604,Família e filhos (Bolsa Família),180874
+Proteção social,1941604,Seguro-desemprego,81831
+Educação,599178,Educação infantil e fundamental I,242793
+Educação,599178,Fundamental II e médio,201144
+Educação,599178,Ensino superior,85452
+Educação,599178,"Merenda, transporte e apoio",40240
+Educação,599178,Outros,13160
+Saúde,590982,Hospitais,322069
+Saúde,590982,Consultas e ambulatórios,164541
+Saúde,590982,Remédios e equipamentos,50932
+Saúde,590982,Outros,35513
+Saúde,590982,Vigilância e vacinação,13021
+Ordem pública e segurança,346997,Tribunais de justiça,181510
+Ordem pública e segurança,346997,Polícia,126154
+Ordem pública e segurança,346997,Presídios,27523
+Ordem pública e segurança,346997,Bombeiros,9567
+Ordem pública e segurança,346997,Outros,2148
+Assuntos econômicos,265604,Transportes,170434
+Assuntos econômicos,265604,Agricultura e pesca,43046
+Assuntos econômicos,265604,Pesquisa e desenvolvimento,17751
+Assuntos econômicos,265604,Comércio e trabalho,17460
+Assuntos econômicos,265604,Outros setores,8191
+Administração geral,329589,"Executivo, Legislativo e Fazenda",206195
+Administração geral,329589,Serviços gerais,101854
+Administração geral,329589,Outros,16937
+Administração geral,329589,Pesquisa básica,4546
+Habitação e urbanismo,159650,Urbanismo e outros,88609
+Habitação e urbanismo,159650,Moradia,27534
+Habitação e urbanismo,159650,Abastecimento de água,23555
+Habitação e urbanismo,159650,Iluminação pública,16201
+Habitação e urbanismo,159650,Desenvolvimento comunitário,3672
+Proteção ambiental,65313,Coleta e tratamento de lixo,32262
+Proteção ambiental,65313,Biodiversidade e paisagem,16644
+Proteção ambiental,65313,Esgoto,13392
+Proteção ambiental,65313,Outros,2480
+Proteção ambiental,65313,Pesquisa,462
+Defesa,59397,Defesa militar,51502
+Defesa,59397,Defesa civil,6549
+Defesa,59397,Pesquisa,1099
+Defesa,59397,Outros,168
+Defesa,59397,Ajuda militar externa,79
+"Cultura, esporte e lazer",47214,Cultura,25615
+"Cultura, esporte e lazer",47214,Esporte e lazer,19882
+"Cultura, esporte e lazer",47214,"Rádio, TV e publicações",1631
+"Cultura, esporte e lazer",47214,Pesquisa,83
+Juros da dívida,971991,Juros e encargos de títulos e contratos da dívida pública,971991

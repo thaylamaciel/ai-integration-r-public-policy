@@ -1,0 +1,13 @@
+# R
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+# large raw downloads are reproducible with scripts/run_analysis.R
+data/raw/
+# OS / editors
+.DS_Store
+*.swp
+# secrets (none are used by this project; keep it that way)
+.Renviron
+.env
